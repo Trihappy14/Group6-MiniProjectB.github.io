@@ -63,7 +63,7 @@ window.SITE_CONFIG = {
     heroVideoPoster: "assets/img/image4.jpg",
     heroVideoAlt: "Autoplay preview of the Oshawa GO railway visualization (academic project)",
     videoCaption:
-      "Autoplay preview (≈20 seconds, normal view): Oshawa GO railway environment in Unity with two freight trains and their matching wagons moving in opposite directions. Interactive 360° video: youtube.com/watch?v=GPXVLHQ3H-8"
+      "Autoplay preview (≈20 seconds, normal view): Oshawa GO railway environment in Unity with two freight trains and their matching wagons moving in opposite directions. Interactive 360° video: youtube.com/watch?v=hRwShJwsDp4"
   },
 
   caseStudy: {
