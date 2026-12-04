@@ -115,7 +115,7 @@ window.SITE_CONFIG = {
       {
         title: "Step 4: Performance Check and 360° Output (Unity Recorder)",
         text: "Compare shadow settings and record the scene as a 360° video for YouTube.",
-        image: "assets/img/image5.jpg"
+        image: "assets/img/image5.jpg?v=2"
       }
     ]
   },
@@ -157,7 +157,7 @@ window.SITE_CONFIG = {
           { text: "Record from a stationary camera with a 360 View source at 4096 × 2048 and 30 FPS as H.264 MP4." },
           { text: "Inject spherical metadata with the Spatial Media Metadata Injector and upload the video to YouTube." }
         ],
-        image: "assets/img/image5.jpg"
+        image: "assets/img/image5.jpg?v=2"
       }
     ]
   },
